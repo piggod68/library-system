@@ -2,7 +2,7 @@
   <h1>    图书列表     </h1>
   <ul>
     <li v-for="b in books" :key="b.isbn">
-      {{ b.title }} --- {{ b.stock }} 本
+      {{ b.title }} -- {{ b.stock }} 本
     </li>
   </ul>
 </template>
