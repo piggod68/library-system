@@ -12,3 +12,7 @@ test.py/
 
 # 数据库密码，绝不进仓库
 config.py
+
+# 前端依赖，npm install 能重新装出来
+node_modules/
+dist/
